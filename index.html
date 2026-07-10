@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Birthday Surprise, En Kanthamani! ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+        body {
+            background: #0d0d1a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        /* Neon Glow Container */
+        .container {
+            width: 90%;
+            max-width: 420px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            padding: 35px 25px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 71, 126, 0.2);
+            box-shadow: 0 0 30px rgba(255, 71, 126, 0.15);
+            text-align: center;
+            position: relative;
+            min-height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .page {
+            display: none;
+            width: 100%;
+            animation: slideIn 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .page.active {
+            display: block;
+        }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        h2 { 
+            color: #ff477e; 
+            margin-bottom: 20px; 
+            font-size: 26px; 
+            text-shadow: 0 0 10px rgba(255, 71, 126, 0.5);
+        }
+        p { 
+            color: #e0e0e0; 
+            line-height: 1.7; 
+            font-size: 15px; 
+            margin-bottom: 20px; 
+        }
+        /* Premium Dual-Language Quotes */
+        .quote-box { 
+            background: rgba(255, 71, 126, 0.1); 
+            padding: 18px; 
+            border-radius: 14px; 
+            margin: 20px 0; 
+            border-right: 4px solid #00f2fe;
+            border-left: 4px solid #ff477e; 
+        }
+        .quote-ta { font-size: 15px; color: #ff7096; font-weight: 500; margin-bottom: 8px; font-style: italic; }
+        .quote-en { font-size: 13px; color: #00f2fe; font-style: italic; }
+        
+        /* Premium Buttons */
+        .btn {
+            background: linear-gradient(45deg, #ff477e, #ff7096); 
+            color: white; 
+            border: none; 
+            padding: 14px 30px; 
+            font-size: 15px; 
+            font-weight: 600; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            transition: 0.3s; 
+            margin-top: 15px; 
+            box-shadow: 0 4px 15px rgba(255, 71, 126, 0.4);
+            letter-spacing: 0.5px;
+        }
+        .btn:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 6px 20px rgba(255, 71, 126, 0.6);
+        }
+        
+        /* Fixed GIF Container with Official GIPHY CDN Links */
+        .gif-container { 
+            width: 100%; 
+            height: 190px; 
+            margin: 15px 0; 
+            overflow: hidden; 
+            border-radius: 14px; 
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+        .gif-container img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .music-btn { 
+            position: absolute; 
+            top: 20px; 
+            right: 20px; 
+            background: rgba(255,255,255,0.1); 
+            border: none; 
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 18px; 
+            cursor: pointer; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .countdown { 
+            font-size: 24px; 
+            font-weight: 700; 
+            color: #00f2fe; 
+            margin: 20px 0; 
+            text-shadow: 0 0 10px rgba(0, 242, 254, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+<audio id="bgm" loop preload="auto">
+    <source src="bgm.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<div class="container">
+
+    <!-- PAGE 1: Welcome & Music Trigger -->
+    <div class="page active" id="p1">
+        <h2>Hey En Kanthamani... 👀</h2>
+        <p>Iniki enna day-nu unaku nenevupடுத்த வரல, iniki la irundhu un bday countdown-ah celebrate panna vandhirken!</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Volum-ah full-ah vacha single file loop idhu... Un mela naan vachrukara unmaiyana love idhu!"</div>
+            <div class="quote-en">"Put on your earphones, let the background beat sync with your heart."</div>
+        </div>
+        <button class="btn" onclick="startSurprise()">Unbox Surprise 🎁</button>
+    </div>
+
+    <!-- PAGE 2: Hostel & Missing Feeling -->
+    <div class="page" id="p2">
+        <h2>Hostel Paasa Poraatangal 😭</h2>
+        <p>Nee anga hostel room-la tiffin box saaptutu enna miss panra... Naan inga unna threndering-ah miss panren di. Intha dhooram dhaan nammalla sethu vaasiduthu.</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Nee illatha intha dhooram enna enna pannuthu theriyuma? Un kooda sanda poda kooda yaarum illa inga!"</div>
+            <div class="quote-en">"Every kilometer between your hostel and my room is just a reminder of how much I need you right next to me."</div>
+        </div>
+        <button class="btn" onclick="nextPage(3)">Next-u Poovom 👉</button>
+    </div>
+
+    <!-- PAGE 3: English & Tamil Deep Love Quote + GIF 1 -->
+    <div class="page" id="p3">
+        <h2>For My Only One ✨</h2>
+        <div class="gif-container">
+            <!-- Official GIPHY High Quality CDN Link -->
+            <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHc3Mnd4cHdnb3Q1bnp0M3U4Ym0ybXlxdmU3M2dpeXF0ZmZudmtmOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L4lvBzeB0c9M4TbB4S/giphy.webp" alt="Love GIF">
+        </div>
+        <div class="quote-box">
+            <div class="quote-ta">"En ulagame un munnadi dhaan vandhu mudiyuthu. Nee en pakkathula irundha mattum dhaan enaku nimmadhi."</div>
+            <div class="quote-en">"You are my home, my comfort zone, and my favorite distraction. I love you more than words can say."</div>
+        </div>
+        <button class="btn" onclick="nextPage(4)">Romance Podhum, Next! 😉</button>
+    </div>
+
+    <!-- PAGE 4: The Heartbreaker Trap -->
+    <div class="page" id="p4">
+        <h2>Oru Mukkiyamaana Decision 🛑</h2>
+        <p>Enaku unna romba pudikum dhaan, aana intha long-distance torture-ah ennala thanga mudila di. Daily phone-la mattum paakradhu enaku set aagala. So...</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Ennala inime un kooda normal-ah dhaan pesa mudiyum. Relationship vendam, let's stop this."</div>
+            <div class="quote-en">"Sometimes giving up on what we have is the only option left for us."</div>
+        </div>
+        <button class="btn" onclick="nextPage(5)">Ennadi Solra??!!! 😡</button>
+    </div>
+
+    <!-- PAGE 5: The Climax Twist Relief -->
+    <div class="page" id="p5">
+        <h2>Aiyyo Kobapadatha Chellam! 😂🏃‍♂️</h2>
+        <p>Relationship-ah stop பண்ணிட்டு... Direct-ah kalyanam பண்ணி unna en veetuku kooptu poga poradha solla vandhen di! Un moonji ippo apdiye paakanume!</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Un warden thitalum, ulagame ethirthalum... un purushan unna kootitu poga vandhute irupen!"</div>
+            <div class="quote-en">"I don't want a girlfriend anymore, I want you as my wife forever. Gotcha!"</div>
+        </div>
+        <button class="btn" onclick="nextPage(6)">Uff.. Polachen, Next poo!</button>
+    </div>
+
+    <!-- PAGE 6: Core Love Dialogue -->
+    <div class="page" id="p6">
+        <h2>Nee Dhaan En Ellaame 😍</h2>
+        <p>Intha ulagathula evlo azhagu irundhalum, un gundamma siriப்புக்கு munnadi edhuvum eedu aagadhu di. Hostel wardens munnadi nee thairiyama irukalam, but en madiyila nee safe child.</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Nee en kooda irukura ovvoru second-um enaku kedaikura aduththa janmam mathiri!"</div>
+            <div class="quote-en">"In a room full of art, I'd still stare at you. You are my forever aesthetic."</div>
+        </div>
+        <button class="btn" onclick="nextPage(7)">Vaa Advance Wish-க்கு!</button>
+    </div>
+
+    <!-- PAGE 7: The Grand Advance Wish + GIF 2 -->
+    <div class="page" id="p7">
+        <h2>Advance Happy Birthday Di!! 🥳🎂</h2>
+        <div class="gif-container">
+            <!-- Official GIPHY Birthday Vibe CDN Link -->
+            <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW00NmwwZGFndHB1cHY4ZzZ3eHozZHh6bXh4YWFxZ3YxeXlycWRxNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WRL7YgP42OKns22wRD/giphy.webp" alt="Birthday GIF">
+        </div>
+        <p>Innum exact-ah 3 days dhaan iruku un bday-ku! July 13 varறதுக்குள்ள நானே உனக்கு ஃபர்ஸ்ட் அட்வான்ஸா விஷ் பண்ணனும்னு தான் இந்த வெப்சைட் பிளான்!</p>
+        <div class="countdown" id="timer">Calculating...</div>
+        <button class="btn" onclick="nextPage(8)">The Ultimate Promise 💍</button>
+    </div>
+
+    <!-- PAGE 8: The Lifetime Promise -->
+    <div class="page" id="p8">
+        <h2>I Promise You, My Queen 💍</h2>
+        <p>Intha birthday-ku naan un pakkathula illa nu feel பண்ணாத, en full soul-um un kooda dhaan irukum. Hostel routine mudichutu room vandha udane en nenaipu dhaan unaku varனும்.</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Happy Advance Birthday En Thangakatti! July 13 unna vera level-la happy aாக்குறேன். I love you deey!"</div>
+            <div class="quote-en">"No matter where life takes us, my heart will always trace back to you. Always yours."</div>
+        </div>
+        <p style="font-size: 11px; color: #888; margin-top: 15px;">Crafted with pure love by un Purushan ❤️</p>
+    </div>
+
+</div>
+
+<script>
+    const bgm = document.getElementById('bgm');
+
+    function startSurprise() {
+        // High-compatibility audio triggering to prevent stuttering
+        const playPromise = bgm.play();
+        if (playPromise !== undefined) {
+            playPromise.then(_ => {
+                console.log("BGM Smoothly playing");
+            }).catch(error => {
+                console.log("Playback engine waiting for interaction");
+            });
+        }
+        nextPage(2);
+    }
+
+    function toggleMusic() {
+        if (bgm.paused) { bgm.play(); } else { bgm.pause(); }
+    }
+
+    function nextPage(pageNumber) {
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => page.classList.remove('active'));
+        document.getElementById('p' + pageNumber).classList.add('active');
+    }
+
+    // Set countdown strictly for July 13
+    const targetDate = new Date("July 13, 2026 00:00:00").getTime();
+
+    setInterval(function() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        const timerElement = document.getElementById("timer");
+        if(timerElement) {
+            if (distance < 0) {
+                timerElement.innerHTML = "HAPPY BIRTHDAY DI!!! 💖";
+            } else {
+                timerElement.innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s";
+            }
+        }
+    }, 1000);
+</script>
+</body>
+</html>
